@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+ .menu-item {
+       @apply flex items-center gap-2 px-4 py-3 text-sm text-[#4b2e1a] hover:bg-[#f3e9df];
+     }
+     .mobile-toggle {
+       @apply w-full flex items-center justify-between px-4 py-3 rounded-lg font-medium text-[#4b2e1a] hover:bg-[#f3e9df];
+     }
+    .mobile-sub {
+      @apply ml-8 flex items-center gap-2 px-4 py-2 rounded-lg text-[#4b2e1a] hover:bg-[#f3e9df];
+ }
